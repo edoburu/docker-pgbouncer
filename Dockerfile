@@ -1,5 +1,5 @@
 FROM alpine:3.24 AS build
-ARG VERSION=1.26.1
+ARG VERSION=1.26.2
 
 # Inspiration from https://github.com/gmr/alpine-pgbouncer/blob/master/Dockerfile
 # hadolint ignore=DL3003,DL3018

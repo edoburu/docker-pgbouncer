@@ -1,5 +1,5 @@
 IMAGE_NAME?=edoburu/pgbouncer
-IMAGE_VERSION?=v1.26.1-p1
+IMAGE_VERSION?=v1.26.2-p0
 
 docker-x86:
 	docker buildx build \
